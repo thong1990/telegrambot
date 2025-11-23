@@ -1,0 +1,36 @@
+{
+  "name": "telegram-cs-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/telegram/bot.ts",
+    "trigger:dev": "trigger.dev dev",
+    "trigger:deploy": "trigger.dev deploy",
+    "build": "tsc"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "customer-service",
+    "trigger.dev",
+    "anchorbrowser"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Intelligent Telegram customer service automation system with AI auto-reply, order checking, and manual approval",
+  "dependencies": {
+    "@trigger.dev/sdk": "^4.1.1",
+    "anchorbrowser": "^0.8.6",
+    "dotenv": "^17.2.3",
+    "openai": "^6.9.1",
+    "telegraf": "^4.16.3",
+    "trigger.dev": "^4.1.1"
+  },
+  "devDependencies": {
+    "@trigger.dev/build": "^4.1.1",
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
